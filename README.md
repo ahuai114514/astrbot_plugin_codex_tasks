@@ -1,6 +1,6 @@
 # Codex 后台任务
 
-AstrBot 管理员可让 Bot 将编程任务提交给 Codex CLI。任务独立运行，结果写入持久化目录，完成后主动回传原会话。
+AstrBot 管理员可让 Bot 将编程任务提交给 Codex CLI。任务独立运行，结果写入持久化目录，完成后由 Bot 在原会话上下文中内部续接。需要告知用户时，Bot 可调用消息工具。
 
 LLM 工具：`codex_task_submit`、`codex_task_status`、`codex_task_stop`、`codex_task_resume`。
 
